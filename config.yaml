@@ -1,0 +1,31 @@
+# EdgePCB-Inspect — Raspberry Pi settings
+
+model: models/best_int8.tflite   # or models/best.onnx, models/best_ncnn_model, models/best.pt
+architecture: YOLOv8n
+
+detection:
+  tile: 640          # must match the tile size used in notebook 01
+  overlap: 0.2
+  conf: 0.25         # minimum confidence for a box to be drawn
+  iou: 0.5           # merge threshold for duplicate boxes from overlapping tiles
+  fail_conf: 0.40    # a board FAILS if any defect has at least this confidence
+
+camera:
+  type: auto         # auto | picamera2 | opencv
+  index: 0           # OpenCV camera index (USB webcam)
+  width: 4608        # Pi Camera Module 3 full resolution; use 1920x1080 for a webcam
+  height: 2592
+
+serial:
+  enabled: true
+  port: auto         # auto-detects the ESP32-S3, or set e.g. /dev/ttyACM0
+  baud: 115200
+
+storage:
+  db: data/inspections.db
+  images: data/images
+
+device:
+  name: pi-bench-1
+  type: Raspberry Pi
+  location: Lab bench

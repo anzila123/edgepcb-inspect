@@ -1,0 +1,10 @@
+opencv-python>=4.8
+numpy
+pyyaml
+pyserial
+streamlit
+pandas
+onnxruntime
+ai-edge-litert
+ncnn
+msvc-runtime; sys_platform == "win32"

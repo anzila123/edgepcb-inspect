@@ -1,0 +1,31 @@
+# EdgePCB-Inspect: laptop settings (used by START_DEMO.bat)
+
+model: models/best_fp32.onnx
+architecture: YOLOv8n
+
+detection:
+  tile: 640
+  overlap: 0.2
+  conf: 0.25
+  iou: 0.5
+  fail_conf: 0.40
+
+camera:
+  type: opencv
+  index: 0           # try 1 if the wrong camera opens
+  width: 1920
+  height: 1080
+
+serial:
+  enabled: false
+  port: auto
+  baud: 115200
+
+storage:
+  db: data/inspections.db
+  images: data/images
+
+device:
+  name: laptop
+  type: Laptop
+  location: Demo

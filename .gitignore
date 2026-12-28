@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+pi/data/
+pi/results/
+pi/last_run.txt
